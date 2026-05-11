@@ -25,13 +25,6 @@ I am a senior engineer specializing in **geotechnical mechanical testing equipme
 
 ---
 
-### 📊 GitHub Stats / 活跃度统计
-
-![Kaifeng's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kaifeng1981&show_icons=true&theme=tokyonight&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kaifeng1981&layout=compact&theme=tokyonight)
-
----
-
 ### 📫 Connect with me / 联系我
 - **Location:** Beijing, China 🇨🇳
 - **Specialty:** Geotechnical Testing Solutions & Software Automation.
